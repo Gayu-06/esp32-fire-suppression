@@ -24,14 +24,7 @@ https://github.com/user-attachments/assets/fc6f543e-3e6b-4fdb-8f54-7fa7e5a4cc54
 
 ## How it works
 
-```mermaid
-flowchart LR
-    L[Left node<br/>ESP32 + flame sensor] -- ESP-NOW --> G
-    R[Right node<br/>ESP32 + flame sensor] -- ESP-NOW --> G
-    G[Gateway ESP32] --> S[Servo + nozzle]
-    G --> D[L298N] --> P[Water pump]
-    G -- Wi-Fi / MQTT --> B[MQTT broker] --> Ph[Phone app]
-```
+<img src="docs/images/architecture.png" width="760" alt="System diagram">
 
 **Nodes.** Each node reads its sensor every 50 ms. Five low readings in a row (250 ms) confirm a fire; ten high readings (500 ms) clear it. The node sends `{nodeId, fire}` to the gateway every 200 ms and lights its onboard LED while a fire is confirmed.
 

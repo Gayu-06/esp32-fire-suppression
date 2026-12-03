@@ -6,7 +6,10 @@ A small-scale model of a wide-area fire response system. Two ESP32 flame-sensor 
   <img src="docs/media/demo.gif" width="480" alt="Demo: lighter held near each sensor, nozzle turns and sprays">
 </p>
 
-<p align="center"><a href="docs/media/demo.mp4">Full demo video (22 s)</a></p>
+
+
+https://github.com/user-attachments/assets/fc6f543e-3e6b-4fdb-8f54-7fa7e5a4cc54
+
 
 ---
 
